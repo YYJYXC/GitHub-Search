@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-14",
+  "categories": [
+    {
+      "id": "AI 学习",
+      "new": [
+        "ACE-Music/ACE-Music-V1-Flash",
+        "HappyFox001/CleanJepa",
+        "vovanphuc/HarmoChrono",
+        "liangdabiao/glm-image-skills",
+        "SeismicNG/IonFramework",
+        "Imbernoulli/fantastic-ml",
+        "lotar/dunno-engine",
+        "haiquanlu/LoopMax",
+        "caTTo1in/EchoMind",
+        "ktgster/physics-informed-ml"
+      ],
+      "rising": [
+        "NVIDIA/NemoClaw",
+        "lidge-jun/opencodex",
+        "anbeime/skill",
+        "OpenCoworkAI/open-codesign",
+        "mizorewww/laya-mlx",
+        "didilili/ai-agents-from-zero",
+        "duoan/TorchCode",
+        "datawhalechina/deepagents-in-action"
+      ],
+      "established": [
+        "tensorflow/tensorflow",
+        "huggingface/transformers",
+        "rasbt/LLMs-from-scratch",
+        "pytorch/pytorch",
+        "microsoft/ML-For-Beginners"
+      ]
+    },
+    {
+      "id": "网络工程",
+      "new": [
+        "robdroid0110/packet-tracker-and-simulator",
+        "xorvanex/cisco-packet-tracer-mcp",
+        "RavLyr/PKA-unlock-wizard-copas",
+        "alexnanow/containerlab-labs",
+        "narrowin/mikrotik-mlag-testsuite",
+        "Leerox25/webui-clab",
+        "ahsanulhaqueromman/VAULT",
+        "Nautomation-Prime/Cisco-Discovery-Audit",
+        "Nautomation-Prime/Access_Switch_Audit",
+        "lucasmdg/MCP-Packet-Tracer"
+      ],
+      "rising": [
+        "liliBestCoder/ghost-proxifier-pro",
+        "TushanDorsey/Network-Engineering-Labs-CCNA-2026",
+        "Mats2208/MCP-Packet-Tracer",
+        "hybridops-tech/hybridops-core",
+        "gnu-gnu/network-fundamentals-lab",
+        "minetechnic2012-lang/claude-ops-inspector",
+        "AliKarami/MikroMCP",
+        "KeepCoolCH/SMBMounter"
+      ],
+      "established": [
+        "netbox-community/netbox",
+        "netalertx/NetAlertX",
+        "srl-labs/containerlab",
+        "nautobot/nautobot",
+        "batfish/batfish"
+      ]
+    },
+    {
+      "id": "量化交易",
+      "new": [
+        "51bodila/awesome-chatgpt-trading",
+        "TalyxTerminal/TalyxTerminal",
+        "nazribenla/jastxmarket",
+        "maxdeg0/awesome-astra-trading",
+        "ObsidianPacker/crypto-grid-bot",
+        "DRiaton/china-multi-asset-quant",
+        "khalid5060/fin-maestro-web-app",
+        "siroapqsef-sudo/metatrader-5-bot",
+        "roan-maverick/ai-trading-strategy-agents",
+        "heysanjeevv/mws-charts"
+      ],
+      "rising": [
+        "ZhuLinsen/daily_stock_analysis",
+        "HKUDS/Vibe-Trading",
+        "OpenByteInc/QuantDinger",
+        "simonlin1212/a-stock-data",
+        "Jakeschincariol/day-trader-skill",
+        "shy3130/tick-stock-panel",
+        "Hithink-Tech-Org/Financial-API",
+        "simonlin1212/TradingAgents-astock"
+      ],
+      "established": [
+        "freqtrade/freqtrade",
+        "microsoft/qlib",
+        "Fincept-Corporation/FinceptTerminal",
+        "wilsonfreitas/awesome-quant",
+        "stefan-jansen/machine-learning-for-trading"
+      ]
+    }
+  ]
+}

@@ -37,7 +37,7 @@ python3 scan.py --category quant
 
 ## 每天自动跑
 
-`run.sh` 会在仓库目录里执行扫描，并把输出追加到 `logs/scan.log`。
+`run.sh` 会在仓库目录里执行扫描，把当天报告提交并推送到远端，再把输出追加到 `logs/scan.log`。
 
 定时任务（本机时区每天 08:05）：
 

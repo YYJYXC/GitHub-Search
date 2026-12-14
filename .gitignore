@@ -4,5 +4,3 @@ __pycache__/
 .env
 logs/
 data/state.json
-reports/*.md
-reports/*.json
